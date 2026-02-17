@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://borz917.github.io/Site-Zelim/sitemap.xml
